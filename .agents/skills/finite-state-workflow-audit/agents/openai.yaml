@@ -1,0 +1,4 @@
+interface:
+  display_name: "Finite-State Workflow Audit"
+  short_description: "Find unreachable states and terminal-path graph defects"
+  default_prompt: "Use $finite-state-workflow-audit to check this declared workflow and explain the graph findings."

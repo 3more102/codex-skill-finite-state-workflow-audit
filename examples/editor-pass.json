@@ -1,0 +1,29 @@
+{
+  "schema": "workflow-fsm-v1",
+  "states": [
+    "draft",
+    "preview",
+    "saved"
+  ],
+  "initial": "draft",
+  "terminals": [
+    "saved"
+  ],
+  "transitions": [
+    {
+      "from": "draft",
+      "event": "preview",
+      "to": "preview"
+    },
+    {
+      "from": "preview",
+      "event": "edit",
+      "to": "draft"
+    },
+    {
+      "from": "preview",
+      "event": "save",
+      "to": "saved"
+    }
+  ]
+}

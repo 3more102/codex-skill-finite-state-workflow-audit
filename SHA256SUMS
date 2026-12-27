@@ -1,0 +1,12 @@
+b319d85964b31cadb1c5f0cc8fb5a2a828cfd692e2c7b28c6a93416dae08dd03  ./.agents/skills/finite-state-workflow-audit/SKILL.md
+3e65bc836835c60c7d8790580a028aa1358550e1579b1916ff8f9b23336b056b  ./.agents/skills/finite-state-workflow-audit/agents/openai.yaml
+c0f62409c58aaf4002a492ab2c9c51855c135a8a48e1e924f42aa2b3ef0a6c51  ./.agents/skills/finite-state-workflow-audit/references/schema.md
+1c2519cefe3ec9ca10eaeae9062a761b6a6f7dd5469b3125a19d2643a21d8b4a  ./.agents/skills/finite-state-workflow-audit/scripts/audit.py
+4e748c851c453f5dd3077a1bd34bf7bafb435e4c4417f5dfe692fe821c9d9838  ./README.md
+7c0dbeed82029cad92e3143129ebf9493f2851cd49992dd316451bb59b27218f  ./evidence/findings.json
+8847fffbe0c0e178cd0e180c8d0fdf7a0e486ed3bb6941c98f6ee42b88ab131d  ./evidence/native-tests.txt
+db349825903d66adffea3ecf1bd8e1803043e8a71cf1a051235dabc5371f5bb0  ./evidence/official-validator.txt
+483242081279cd59d3dfeed7a1845a09c0d6b7c3a0e749729c62197dc06ac719  ./evidence/pass.json
+af22980447074cc74dc9678e2b52b5ee861d7c684afbb2cf89fd3f783bed6d6a  ./examples/editor-findings.json
+cc92f3d0fd874f4ab5bc5cf8744f1bbbb17091e785980092d093bfe46ebf3ecf  ./examples/editor-pass.json
+d9af7f6396c85981894ab5eaeb9f03ba0a567bb0c82bfad0d8621e5f04762f4e  ./tests/test_cli.py

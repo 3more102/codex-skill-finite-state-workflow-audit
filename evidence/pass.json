@@ -1,0 +1,25 @@
+{
+  "dead_end_witnesses": {
+    "omitted": 0,
+    "paths": [],
+    "reported": 0
+  },
+  "initial_state_row": 1,
+  "no_terminal_path_state_rows": [],
+  "no_terminal_path_witnesses": {
+    "omitted": 0,
+    "paths": [],
+    "reported": 0
+  },
+  "reachable_count": 3,
+  "reachable_no_terminal_path_rows": [],
+  "reachable_nonterminal_dead_end_rows": [],
+  "reachable_terminal_count": 1,
+  "scope": "existential graph reachability only; not all-path liveness",
+  "state_count": 3,
+  "status": "NO_FINDINGS",
+  "terminal_count": 1,
+  "transition_count": 3,
+  "unreachable_state_rows": [],
+  "unreachable_terminal_rows": []
+}

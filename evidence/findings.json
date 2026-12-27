@@ -1,0 +1,77 @@
+{
+  "dead_end_witnesses": {
+    "omitted": 0,
+    "paths": [
+      {
+        "prefix_truncated": false,
+        "shortest_path_length": 1,
+        "state_row": 4,
+        "transition_row_prefix": [
+          4
+        ]
+      }
+    ],
+    "reported": 1
+  },
+  "initial_state_row": 1,
+  "no_terminal_path_state_rows": [
+    4,
+    5,
+    6
+  ],
+  "no_terminal_path_witnesses": {
+    "omitted": 0,
+    "paths": [
+      {
+        "prefix_truncated": false,
+        "shortest_path_length": 1,
+        "state_row": 4,
+        "transition_row_prefix": [
+          4
+        ]
+      },
+      {
+        "prefix_truncated": false,
+        "shortest_path_length": 2,
+        "state_row": 5,
+        "transition_row_prefix": [
+          1,
+          5
+        ]
+      },
+      {
+        "prefix_truncated": false,
+        "shortest_path_length": 3,
+        "state_row": 6,
+        "transition_row_prefix": [
+          1,
+          5,
+          6
+        ]
+      }
+    ],
+    "reported": 3
+  },
+  "reachable_count": 6,
+  "reachable_no_terminal_path_rows": [
+    4,
+    5,
+    6
+  ],
+  "reachable_nonterminal_dead_end_rows": [
+    4
+  ],
+  "reachable_terminal_count": 1,
+  "scope": "existential graph reachability only; not all-path liveness",
+  "state_count": 8,
+  "status": "FINDINGS",
+  "terminal_count": 2,
+  "transition_count": 8,
+  "unreachable_state_rows": [
+    7,
+    8
+  ],
+  "unreachable_terminal_rows": [
+    8
+  ]
+}

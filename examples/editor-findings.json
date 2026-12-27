@@ -1,0 +1,60 @@
+{
+  "schema": "workflow-fsm-v1",
+  "states": [
+    "draft",
+    "preview",
+    "saved",
+    "stalled",
+    "loop-a",
+    "loop-b",
+    "obsolete",
+    "archived"
+  ],
+  "initial": "draft",
+  "terminals": [
+    "saved",
+    "archived"
+  ],
+  "transitions": [
+    {
+      "from": "draft",
+      "event": "preview",
+      "to": "preview"
+    },
+    {
+      "from": "preview",
+      "event": "edit",
+      "to": "draft"
+    },
+    {
+      "from": "preview",
+      "event": "save",
+      "to": "saved"
+    },
+    {
+      "from": "draft",
+      "event": "error",
+      "to": "stalled"
+    },
+    {
+      "from": "preview",
+      "event": "retry",
+      "to": "loop-a"
+    },
+    {
+      "from": "loop-a",
+      "event": "advance",
+      "to": "loop-b"
+    },
+    {
+      "from": "loop-b",
+      "event": "back",
+      "to": "loop-a"
+    },
+    {
+      "from": "obsolete",
+      "event": "save",
+      "to": "saved"
+    }
+  ]
+}
